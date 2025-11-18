@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>eCommerce Product Detail</title>
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,700" rel="stylesheet">
+    <link href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.0/css/bootstrap.min.css" rel="stylesheet" id="bootstrap-css">
+    <link rel="stylesheet" href="../css/detail.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+  </head>
+  <body>
+
+    <!-- Header Section -->
+    <nav>
+      <div class="container" style="margin-top: 2%;" >
+        <div class="row ">
+          <div class="col-3" style=" margin-left: 3%;">
+            <a class="navbar-brand" href="/index.html" style="color: black;">
+              <svg xmlns="http://www.w3.org/2000/svg" width="50" fill="currentColor" class="bi bi-tropical-storm"viewBox="0 0 16 16">
+                <path d="M8 9.5a2 2 0 1 0 0-4 2 2 0 0 0 0 4" />
+                <path d="M9.5 2c-.9 0-1.75.216-2.501.6A5 5 0 0 1 13 7.5a6.5 6.5 0 1 1-13 0 .5.5 0 0 1 1 0 5.5 5.5 0 0 0 8.001 4.9A5 5 0 0 1 3 7.5a6.5 6.5 0 0 1 13 0 .5.5 0 0 1-1 0A5.5 5.5 0 0 0 9.5 2M8 3.5a4 4 0 1 0 0 8 4 4 0 0 0 0-8" />
+              </svg>
+              <b style="font-size: 35px;">Asala</b>
+            </a>
+          </div>
+  
+          <!-- Shopping Cart Icon with Badge -->
+          <div class="col-3 " style=" margin-left: 70%; margin-top: 3%;">
+            <svg id="open-panier" xmlns="http://www.w3.org/2000/svg" width="30" fill="currentColor" class="bi bi-cart-fill" viewBox="0 0 16 16">
+              <a>
+                <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5M5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2"/>
+              </a>
+            </svg>
+            <span id="cart-badge" class="badge">0</span>
+          </div>
+        </div>
+        <hr>
+      </div>
+    </nav>
+
+    <!-- Product Detail Section -->
+    <div class="container">
+      <div class="card" style="border-radius: 20px; margin-top: 10%;">
+        <div class="container-fliud ">
+          <div class="wrapper row">
+            <div class="preview col-md-6">
+              <div class="preview-pic tab-content">
+                <div class="tab-pane active" id="pic-1"><img src="../images/3pies.avif" /></div>
+                <div class="tab-pane" id="pic-2"><img src="../images/3pies.avif" /></div>
+                <div class="tab-pane" id="pic-3"><img src="../images/6-cup.jpg" /></div>
+                <div class="tab-pane" id="pic-4"><img src="../images/3pies.avif" /></div>
+                <div class="tab-pane" id="pic-5"><img src="../images/3pies.avif" /></div>
+              </div>
+              <ul class="preview-thumbnail nav nav-tabs">
+                <li class="active"><a data-target="#pic-1" data-toggle="tab"><img src="../images/3pies.avif" /></a></li>
+                <li><a data-target="#pic-2" data-toggle="tab"><img src="../images/3pies.avif" /></a></li>
+                <li><a data-target="#pic-3" data-toggle="tab"><img src="../images/3pies.avif" /></a></li>
+                <li><a data-target="#pic-4" data-toggle="tab"><img src="../images/3pies.avif" /></a></li>
+                <li><a data-target="#pic-5" data-toggle="tab"><img src="../images/3pies.avif" /></a></li>
+              </ul>
+            </div>
+            <div class="details col-md-6">
+              <h3 class="product-title">trois pièces</h3>
+              <div class="rating">
+                <div class="stars">
+                  <span class="fa fa-star checked"></span>
+                  <span class="fa fa-star checked"></span>
+                  <span class="fa fa-star checked"></span>
+                  <span class="fa fa-star"></span>
+                  <span class="fa fa-star"></span>
+                </div>
+                <span class="review-no">41 avis</span>
+              </div>
+              <p class="product-description">Disponible maintenant à un prix spécial avec une livraison rapide à votre porte.</p>
+              <h4 class="price">Prix ​​actuel: <span>699dh</span></h4>
+              <p class="vote"><strong>91%</strong> des acheteurs ont apprécié ce produit ! <strong>(87 voix)</strong></p>
+              <h5 class="sizes">Tailles:
+                <span class="size" data-toggle="tooltip" title="small">S</span>
+                <span class="size" data-toggle="tooltip" title="medium">M</span>
+                <span class="size" data-toggle="tooltip" title="extra large">XL</span>
+              </h5>
+              <h5 class="colors">Couleurs:
+                <span class="color orange not-available" data-toggle="tooltip" title="Not In store"></span>
+                <span class="color green"></span>
+                <span class="color blue"></span>
+              </h5>
+              <div class="action">
+                <button class="add-to-cart btn btn-default" type="button">Ajouter au panier</button>
+                <button class="like btn btn-default" type="button"><span class="fa fa-heart"></span></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cart Sidebar -->
+    <div id="cart" class="side-panier">
+      <h4 style="margin-bottom: 20px;">🛒 Votre panier</h4>
+      <div id="cart-items">Aucun article pour l’instant.</div>
+      <div id="total-price" style="font-size: 18px; font-weight: bold; margin-top: 20px;">Total: 0 dh</div>
+    </div>
+
+    <script>
+      const panierIcon = document.getElementById("open-panier");
+      const panier = document.getElementById("cart");
+      const panierItems = document.getElementById("cart-items");
+      const addToCartBtn = document.querySelector(".add-to-cart");
+      const cartBadge = document.getElementById("cart-badge");
+      let totalPrice = 0;
+      let itemCount = 0;
+    
+      // Toggle the cart sidebar
+      panierIcon.addEventListener("click", () => {
+        panier.classList.toggle("active");
+      });
+    
+      // Add product to cart
+      addToCartBtn.addEventListener("click", () => {
+        const productName = document.querySelector(".product-title").innerText;
+        const priceText = document.querySelector(".price span").innerText;
+        const price = parseFloat(priceText.replace("dh", "").trim());
+    
+        // Create a new cart item
+        const newItem = document.createElement("div");
+        newItem.classList.add("cart-item");
+        newItem.innerHTML = `
+          <p>${productName} - ${priceText}</p>
+          <div class="quantity">
+            <button class="minus-btn">-</button>
+            <span class="quantity-value">1</span>
+            <button class="plus-btn">+</button>
+          </div>
+          <button class="remove-btn btn btn-danger">Supprimer</button>
+          <button class="buy-btn btn btn-success">Acheter</button>
+        `;
+    
+        // Add item to cart
+        panierItems.appendChild(newItem);
+    
+        // Update cart badge
+        itemCount++;
+        cartBadge.innerText = itemCount;
+    
+        // Update total price
+        totalPrice += price;
+        updateTotalPrice();
+    
+        // Elements inside the new cart item
+        const plusBtn = newItem.querySelector(".plus-btn");
+        const minusBtn = newItem.querySelector(".minus-btn");
+        const quantityValue = newItem.querySelector(".quantity-value");
+        const removeBtn = newItem.querySelector(".remove-btn");
+        const buyBtn = newItem.querySelector(".buy-btn");
+    
+        // Increment quantity
+        plusBtn.addEventListener("click", () => {
+          let quantity = parseInt(quantityValue.innerText);
+          quantity++;
+          quantityValue.innerText = quantity;
+          totalPrice += price;
+          updateTotalPrice();
+        });
+    
+        // Decrement quantity
+        minusBtn.addEventListener("click", () => {
+          let quantity = parseInt(quantityValue.innerText);
+          if (quantity > 1) {
+            quantity--;
+            quantityValue.innerText = quantity;
+            totalPrice -= price;
+            updateTotalPrice();
+          }
+        });
+    
+        // Remove item
+        removeBtn.addEventListener("click", () => {
+          const quantity = parseInt(quantityValue.innerText);
+          panierItems.removeChild(newItem);
+          itemCount--;
+          cartBadge.innerText = itemCount;
+          totalPrice -= price * quantity;
+          updateTotalPrice();
+        });
+    
+        // Buy item
+        buyBtn.addEventListener("click", () => {
+          const quantity = parseInt(quantityValue.innerText);
+          const totalItemPrice = price * quantity;
+          alert(`✅ Vous avez acheté: ${productName}\n💰 Total: ${totalItemPrice} dh`);
+        });
+      });
+    
+      // Update total price
+      function updateTotalPrice() {
+        const totalElement = document.getElementById("total-price");
+        totalElement.innerText = `Total: ${totalPrice} dh`;
+      }
+    </script>
+    
+    <style>
+      #cart {
+        position: fixed;
+        top: 70px;
+        right: 20px;
+        width: 300px;
+        max-height: 400px;
+        background-color: white;
+        border: 1px solid #ddd;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        padding: 15px;
+        overflow-y: auto;
+        display: none;
+        z-index: 999;
+      }
+
+      #cart.active {
+        display: block;
+      }
+
+      .cart-item {
+        background-color: #f9f9f9;
+        padding: 10px;
+        margin-bottom: 10px;
+        border-radius: 8px;
+        font-size: 14px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+
+      .cart-item p {
+        margin: 0;
+        flex: 1;
+      }
+
+      .cart-item button {
+        padding: 4px 8px;
+        font-size: 12px;
+        border-radius: 6px;
+      }
+
+      #total-price {
+        margin-top: 10px;
+        font-weight: bold;
+        text-align: left;
+        font-size: 15px;
+        color: #333;
+      }
+    </style>
+
+  </body>
+</html>

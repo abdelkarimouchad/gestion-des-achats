@@ -1,0 +1,73 @@
+body{
+    background-image:url(../images/siel.avif);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-feature-settings: "smcp", "zero";
+}
+.card-img-top{
+    border-radius: 40px;
+    padding: 20px;
+}
+.card{
+    border-radius: 30px;
+    border: 0;
+    background-color: rgb(245, 246, 240);
+    color: rgb(162, 86, 86);
+    cursor:pointer;
+    
+}
+.card-body{
+    padding: 25px;
+}
+.btn-primary{
+    border-radius: 50px;
+    width: 120px;
+}
+.btn-primary:hover{
+    background-color: black;
+}
+button{
+    border-radius: 50px;
+}
+s{
+    color: crimson;
+}
+footer{
+    background-color: rgba(105, 69, 35, 0.425);
+}
+.card:hover{
+    background-color: rgba(225, 214, 214, 0.866);
+    transition: 0.5s;
+    transform: scale(0.9);
+
+}
+    
+.checked {
+  color: orange;
+}
+img{
+    height: 300px;
+}
+  
+/**/.heart-btn {
+    background-color: transparent;
+    border: none;
+    color: grey;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.heart-btn.liked {
+    color: red;
+}
+
+#cart-btn {
+    background-color: transparent;
+    border: none;
+    position: relative;
+}
+
+#cart-count {
+    font-size: 14px;
+}

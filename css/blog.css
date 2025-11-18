@@ -1,0 +1,34 @@
+*{
+    font-feature-settings: "smcp", "zero";
+
+}
+body {
+    background-image: url(../images/siel.avif);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+footer{
+    background-color: rgba(105, 69, 35, 0.425);
+}
+nav b{
+    font-size: 30px;
+} 
+nav ul li {
+    margin: 20px;
+}
+
+.container ul li{
+    font-size:25px;
+} 
+img{
+    border-radius: 10px;
+}
+img:hover{
+    transform: scale(1.1);
+    transition: 0.5s;
+
+
+}
+

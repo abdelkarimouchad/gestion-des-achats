@@ -1,0 +1,49 @@
+/*page login*/
+* {
+    font-feature-settings: "smcp", "zero";
+}
+
+body {
+    background-image: url(../images/siel.avif);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+}
+
+.card {
+    border-radius: 20px;
+}
+
+.container {
+    margin-top: 150px;
+}
+
+a {
+    color: rgb(112, 110, 238);
+}
+
+footer {
+    width: 100%; 
+    margin-top: 6%;
+    background-color: rgba(105, 69, 35, 0.425);
+}
+#btn {
+    width: 200px;
+}
+nav b{
+    font-size: 30px;
+} 
+nav ul li {
+    margin: 20px;
+}
+a:hover{
+    background-color: rgba(72, 29, 29, 0.187);
+}
+a{
+    border-radius: 30px;
+
+}
+.container ul li{
+    font-size:25px;
+}

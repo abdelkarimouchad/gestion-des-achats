@@ -1,0 +1,55 @@
+*{
+    font-feature-settings: "smcp", "zero";
+
+}
+body {
+    background-image: url(../images/siel.avif);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+.contact-info {
+    background: #eee;
+    border-radius: 10px;
+    padding: 7%;
+    width: 50%;
+    height: 50%;
+    margin-top: 13%;
+    font-size: 15px;
+}
+.contact-info h5 {
+    margin-bottom: 20px;
+}
+.contact-info p {
+    margin: 0;
+}
+.contact-info a {
+    color: #9d6258;
+    text-decoration: none;
+}
+.contact-info{
+    text-align: center;
+}
+footer {
+    margin-top: 3%;
+    width: 100%; 
+    background-color: rgba(105, 69, 35, 0.425);
+}
+nav b{
+    font-size: 30px;
+} 
+nav ul li {
+    margin: 20px;
+}
+a:hover{
+    background-color: rgba(72, 29, 29, 0.187);
+}
+a{
+    border-radius: 30px;
+    font-size: 18px;
+
+}
+.container ul li{
+    font-size:25px;
+}
+
